@@ -23,7 +23,7 @@ body::before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: url("./img/doom.jpg") center 10% / cover no-repeat;
+  background: url("./img/background.jpg") center 10% / cover no-repeat;
   opacity: 0.07;
 }
 

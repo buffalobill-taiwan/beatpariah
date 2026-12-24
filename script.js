@@ -1,8 +1,7 @@
 const colorOrder = 'CWUBRGZAL';
-const storageKey = 'beatdoom:solved:v1';
+const storageKey = 'beatpariah:solved:v1';
 const starterAnswerIds = [
   'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14', // Thassa's Oracle
-  '29f290277a95a7bfff52dd2018a0d8bc2effbaf686292bc7033b1e46b2c530ff', // Jace, Wielder of Mysteries
 ];
 answers.sort((first, second) =>
   colorOrder.indexOf(first.code[0]) - colorOrder.indexOf(second.code[0]) ||
@@ -376,7 +375,7 @@ downloadProgress.addEventListener('click', () => {
     if (url === 'data:,') throw new Error('Empty PNG');
     const link = document.createElement('a');
     link.href = url;
-    link.download = 'beatdoom-progress.png';
+    link.download = 'beatpariah-progress.png';
     link.click();
     shareImageError.hidden = true;
   } catch {
