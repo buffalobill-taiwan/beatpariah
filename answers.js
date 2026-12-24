@@ -138,4 +138,12 @@ const answers = [
       '6ee2557e19aef2e5d076a59080da957e2c64a969f7060ba8bd9ebe8108857249',
     ],
   },
+  {
+    code: 'B8_8',
+    hashes: [
+      '2d7f4743118aef87590976ae7eaa9087f48fee5ab93f89fdd0b9cc52d6948eb6',
+      '64fa4c11947a27a9141b6cbfca6b5e664e2c5aa98747d1e70cbbfe2bfbdbc1ec',
+      'bb9b9010711b7c1fdc45ee0663af8732ae4c64fe099af4580ac2318a3282d1ac',
+    ],
+  },
 ];
