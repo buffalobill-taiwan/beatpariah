@@ -114,4 +114,12 @@ const answers = [
       'dfaabe67a20360ea99e0b6b3e8fc2a4eceb214eba913a37bb81af463a8fbc5b3',
     ],
   },
+  {
+    code: 'G7_13',
+    hashes: [
+      '3af0125da17fa81f57d2606e9186cfa64075f58a4a2861bcae50d0662ac0455b',
+      '636a1d3c8b6f0d46245310fe1d1289abd153acf392b0eb803dabf62fce10a5c4',
+      '4aab48f0143c534e98b4cdaa96e05d9c8c45a574faaace3577008a0b2711ae07',
+    ],
+  },
 ];
