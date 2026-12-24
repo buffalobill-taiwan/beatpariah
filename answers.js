@@ -130,4 +130,12 @@ const answers = [
       '4a1f73f811bfea8a373a0a4f22188b9993e6131eaad20f2e4f62abb80afc79d5',
     ],
   },
+  {
+    code: 'B10_7',
+    hashes: [
+      'e0e3aa72cd21a187c11c3030f2c7156d8cea682dcc8e979e64c641a05f53f4b8',
+      '6d902425a16c08a4070ff36de62c78dd6f1fc19d44abfddb2776b8a844533d00',
+      '6ee2557e19aef2e5d076a59080da957e2c64a969f7060ba8bd9ebe8108857249',
+    ],
+  },
 ];
