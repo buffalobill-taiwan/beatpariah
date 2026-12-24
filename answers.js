@@ -122,4 +122,12 @@ const answers = [
       '4aab48f0143c534e98b4cdaa96e05d9c8c45a574faaace3577008a0b2711ae07',
     ],
   },
+  {
+    code: 'W7_2_10',
+    hashes: [
+      'e75854ff9f8e76252f144f55ed43757c220435a124abfb2d552009390f38866f',
+      '2ba0232075dab5fed1ef7288a223fe1cd6c8748716a942e0464223096c20fef6',
+      '4a1f73f811bfea8a373a0a4f22188b9993e6131eaad20f2e4f62abb80afc79d5',
+    ],
+  },
 ];
